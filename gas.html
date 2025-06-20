@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Image Search</title>
+        <link rel="stylesheet" href="stles.css">
+    </head>
+    <body>
+        <div class="tr">
+            <img src="google logo.png" class="left-img" alt="Google logo" height="25px" padding-bottom="10px">
+            <a href="index.html">Google Search</a>
+        </div>
+        <div class="appbar">
+            Advanced Search
+        </div>
+        <div class="line"></div>
+        <div style="color: #333333; font: 16px Arial, sans-serif; padding-top: 45px ;padding-left: 35px;">
+            Find pages with...
+        </div>
+        <form action="https://www.google.com/search">
+            <div class="r">
+                <div class="l">
+                    <label for="q1">all these words:</label>
+                </div>
+            <input type="text" class="in" id="q1" name="q" placeholder="All these words">
+            </div>
+            <div class="r">
+                <div class="l">
+                    <label for="q2">this exact word or phrase:</label>
+                </div>
+            <input type="text" class="in" id="q2" name="as_epq" placeholder="This exact word or phrase">
+            </div>
+            <div class="r">
+                <div class="l">
+                    <label for="q3">any of these words:</label>
+                </div>
+            <input type="text" class="in" id="q3" name="as_oq" placeholder="Any of these words">
+            </div>
+            <div class="r">
+                <div class="l">
+                    <label for="q4">none of these words:</label>
+                </div>
+            <input type="text" class="in" id="q4" name="as_eq" placeholder="None of these words">
+            </div>
+            <div class="gab">
+                <input type="submit" class="adgab" value="Advanced Search">
+            </div>
+        </form>
+    </body>
+</html>
